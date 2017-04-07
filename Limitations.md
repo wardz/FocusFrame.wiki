@@ -6,5 +6,6 @@ When using this addon there are some limitations or caveats you should know abou
 - Cast & buff tracking requires no targeting but are only tracked if the focus is within the combat log range (40 yards). <sup>(There are other addons that may change the combat log range. Buffs are also refreshed on focus targeted incase a buff was not found in the combat log.)</sup>
 - Castbar may show incorrect timers when focus uses different spell ranks.
 - For some reason all **healing** spell casts are not tracked if the focus is inside your party. Not sure if this is a vanilla thing or Elysium bug.
+- Casts are not tracked if you focus yourself.
 
 This addon is only tested on Elysium servers. Other servers might not have implemented all the combat log events required for this addon to function properly.
