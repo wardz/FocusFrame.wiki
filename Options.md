@@ -1,5 +1,3 @@
-### Options
-
 **Set frame scale: (0.2 - 2.0)**
 ```
 /foption scale 1.0
