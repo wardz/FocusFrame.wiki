@@ -7,5 +7,7 @@ When using this addon there are some limitations or caveats you should know abou
 - Castbar may show incorrect timers when focus uses different spell ranks. It's also not able to detect fakecasting.
 - For some reason all **healing** spell casts are not tracked if the focus is inside your party. Not sure if this is a vanilla thing or Elysium bug.
 - Casts are not tracked if you set yourself as focus. This is fixable but pointless.
+- Target of Target frame is not supported.
+- This addon is only tested on Elysium servers. Other servers might not have implemented all the combat log events required for this addon to function properly.
 
-This addon is only tested on Elysium servers. Other servers might not have implemented all the combat log events required for this addon to function properly.
+With that said, this is the best you gonna get for vanilla. Every other feature works just like on retail
