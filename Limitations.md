@@ -3,7 +3,7 @@ When using this addon there are some limitations or caveats you should know abou
 - **There's no way to distinguish between NPCs with the exact same name. So most of this addon's functionality won't work properly on mobs.** <sup>(`/fcast` will be used on nearest unit found when focus is npc)</sup>
 - Certain values like mana are only updated when you or someone else in your party targets the focus target, or when you're using `/fcast`. <sup>(Values are updated in "real time" if the focus is a party member.)</sup>
 - Health is updated same way as power, but will also update when the focus target's nameplate is visible.
-- Casts & buffs for focus are only tracked if the focus is within 40 yards range of your character. <sup>(There are other addons that may change the combat log range)</sup>
+- Casts & buffs for focus requires no targeting but are only tracked if the focus is within 40 yards range of your character. <sup>(There are other addons that may change the combat log range)</sup>
 - Castbar may show incorrect timers when focus uses different spell ranks.
 - For some reason all **healing** spell casts are not tracked if the focus is inside your party. Not sure if this is a vanilla thing or Elysium bug.
 
