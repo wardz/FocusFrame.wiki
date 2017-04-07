@@ -1,5 +1,6 @@
-## Chat commands
 Warning: If you're a rogue or feral you will lose all your combo points when using these commands. (Due to target switching)
+
+***
 
 **Focus current target or by name:**
 
