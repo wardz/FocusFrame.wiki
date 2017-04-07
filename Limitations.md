@@ -5,4 +5,5 @@ When using this addon there are some limitations or caveats you should know abou
 - Health is updated same way as power, but will also update when the focus target's nameplate is in range.
 - Casts & buffs for focus are only tracked if the focus is within 40 yards range of your character.
 - For some reason **healing** spell casts are not tracked if the focus is inside your party. Not sure if this is a vanilla thing or Elysium bug.
-- This addon is only tested on Elysium servers. Other servers might not have implemented all the combat log events required for this addon to function properly.
+
+This addon is only tested on Elysium servers. Other servers might not have implemented all the combat log events required for this addon to function properly.
