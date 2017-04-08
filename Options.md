@@ -10,7 +10,7 @@
 /foption lock
 ```
 
-**Toggle fading of frame when focus hasn't been updated for ~10s:**
+**Toggle fading of frame when focus hasn't been updated/seen for ~10s:**
 ```
 /foption fade
 ```
