@@ -2,6 +2,8 @@ Warning: If you're a rogue or feral you will lose all your combo points when usi
 
 ***
 
+# Macros
+
 **Focus current target or by name:**
 
 <sup>Will clear current focus if you have no target.</sup>
@@ -53,14 +55,3 @@ or:
 ```
 /clearfocus
 ```
-
-***
-
-If you need more advanced macros, you'll need to create your own script. "/fcast spell" can be accessed in scripts using `SlashCmdList.FCAST("spell")`
-
-Example: This macro will cast Polymorph on focus if SHIFT modifier is held down, or else it'll cast it on current target.
-```
-/run if IsShiftKeyDown() then SlashCmdList.FCAST("Polymorph") else CastSpellByName("Polymorph") end
-```
-
-You can also use the addon CastModifier for retail like cast macro conditionals. But be warned that CastModifier uses a case insensitive target scan, resulting in wrong player sometimes being targeted if focus is not found (i.e out of range)
