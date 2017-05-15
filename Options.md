@@ -1,3 +1,5 @@
+# Option slash commands
+
 **Set frame scale: (0.2 - 2.0)**
 ```
 /foption scale 1.0
@@ -25,4 +27,22 @@
 /foption reset
 ```
 
-For more advanced use cases, you can edit the focus frame directly using scripts just like with the target frame. Just replace "Target" with "Focus" for the frame names.
+
+***
+# Advanced options
+
+**Toggle optimization for aura/cast tracking: [v1.2.0+]**
+```
+/foption strictaura
+```
+Enabling this will make the addon only track auras/casts while focus is sat, and only store auras/casts if the caster name matches current focus name. In addition, any stored auras will be wiped every time focus is changed. This gives A LOT better performance, but will make aura scan for enemies less accurate since any buffs gained/faded by the enemy while not focused will be ignored.
+
+I recommend enabling this option if you either switch focus targets infrequently, only use focus for friendly units, or if you start noticing performance problems in big groups.
+
+
+**Disable nameplate scanning: [v1.2.0+]**
+```
+/foption noplates
+```
+If you don't play with nameplates enabled you can use this to get better performance.
+Note that nameplates are used to scan for focus health so playing without nameplates is not recommended.
