@@ -20,6 +20,8 @@ Warning: If you're a rogue or feral you will lose all your combo points when usi
 **Cast spell on focus target:**
 
 <sup>fcast will be used on nearest unit found when there are multiple mobs with the same name.</sup>
+
+<sup>You may also use pet attack like this: `/fcast petattack`</sup>
 ```
 /fcast spellname
 ```
