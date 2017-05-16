@@ -35,7 +35,7 @@
 ```
 /foption strictaura
 ```
-Enabling this will make the addon only track auras/casts while focus is sat, and only store auras/casts if the caster name matches current focus name. In addition, any stored auras will be wiped every time focus is changed. This gives A LOT better performance, but will make aura scan for enemies less accurate since any buffs gained/faded by the enemy while not focused will be ignored. So i.e if you focus someone while or before they're casting a spell, the spell won't be shown on the focus frame until recasted.
+Enabling this will make the addon only track auras/casts while focus is sat, and only store auras/casts if the caster name matches current focus name. In addition, any stored auras will be wiped every time focus is changed. This gives A LOT better performance, but will make aura scan for enemies less accurate since any buffs gained/faded by the enemy while not focused will be ignored. So i.e if you focus someone while they're casting a spell, the spell won't be shown on the focus frame until recasted.
 
 I recommend enabling this option if you either switch focus targets infrequently, only use focus for friendly units, or if you start noticing performance problems in big groups.
 
