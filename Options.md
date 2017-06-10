@@ -37,7 +37,7 @@
 ```
 Enabling this will make the addon only track auras/casts in the combat log while focus is sat, and only store auras/casts if the caster name matches current focus name. In addition, any stored auras will be wiped every time focus is changed. This gives A LOT better performance, but will make aura scan for enemies less accurate since any buffs gained/faded by the enemy while not focused will be ignored. So i.e if you set focus on someone while they're casting a spell, the spell won't be shown on the focus frame unless they recast it after.
 
-<sup>(Buffs are still resynced on focus targeted or mouseover, but only debuffs are synced for enemies.)</sup>
+<sup>(Buffs are still updated on focus targeted or mouseover, but only debuffs are updated for enemies.)</sup>
 
 I recommend enabling this option if you either switch focus targets infrequently, only use focus for friendly units, or if you start noticing performance problems in big groups.
 
