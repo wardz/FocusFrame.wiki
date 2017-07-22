@@ -57,3 +57,13 @@ or:
 ```
 /clearfocus
 ```
+
+
+***
+All slash commands may be accessed in lua scripts like this:
+
+`/fcast` -> `SlashCmdList.FCAST('spell')`
+
+`/focus` -> `SlashCmdList.FOCUS()`
+
+and so on. Fcast also has a shorthand, `fcast('spell')`.
