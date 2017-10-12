@@ -9,3 +9,4 @@ When using this addon there are some limitations or caveats you should know abou
 - Health is updated same way as mana, but will also update when the focus target's nameplate is visible.
 - Cast & buff tracking have a max range of 40 yards.
 - Healing spells are not tracked if the focus is a party member. Not sure if this is a vanilla thing or Elysium bug.
+- Only English client is supported.
