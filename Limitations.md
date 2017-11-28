@@ -1,4 +1,4 @@
-_This addon is only tested on Elysium servers. Other servers might not have implemented all the combat log events required for this addon to function properly._
+_This addon is only tested on Elysium/Light's Hope servers. Other servers might not have implemented all the combat log events required for this addon to function properly._
 
 ***
 
