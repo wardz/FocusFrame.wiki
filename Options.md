@@ -22,6 +22,11 @@
 /foption nohide
 ```
 
+**Toggle Focus' target frame. (Target of Target):**
+```
+/foption target
+```
+
 **Reset to default:**
 ```
 /foption reset
