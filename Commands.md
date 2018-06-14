@@ -58,6 +58,11 @@ or:
 /clearfocus
 ```
 
+**Focus target if no focus, clear focus if focus exists:**
+```
+/run SlashCmdList[FocusCore:FocusExists() and "CLEARFOCUS" or "FOCUS"]()
+```
+
 ***
 # Advanced commands
 
@@ -102,6 +107,7 @@ current target has the raid marker 5, aka Moon. You can set the amount of target
 using `/foption tarcycles 15`.
 
 **If you're not in a group, it'll default back to `/fcast` behaviour.**
+
 
 ***
 All slash commands may be accessed in Lua scripts like this:
