@@ -58,9 +58,52 @@ or:
 /clearfocus
 ```
 
+***
+# Advanced commands
+
+**Set raid marker icon for focus:**
+
+Replace 5 with the index for the raid icon.
+<details>
+<summary>Click to see all icon indexes</summary>
+
+1 = Yellow 4-point Star
+
+2 = Orange Circle
+
+3 = Purple Diamond
+
+4 = Green Triangle
+
+5 = White Crescent Moon
+
+6 = Blue Square
+
+7 = Red "X" Cross
+
+8 = White Skull
+
+</details>
+
+```
+/fmark 5
+```
+
+**Cast ability on focus with the specified raid mark only:**
+
+Useful when multiple mobs have exact same name.
+Replace 5 with the raid icon index. See `/fmark` above for these.
+```
+/fmcast 5 spellname
+```
+The macro above will cycle through nearby enemies until correct target is found (max 15 cycles) and cast `spellname` ONLY if the
+current target has the raid marker 5, aka Moon. You can set the amount of targets to cycle through
+using `/foption tarcycles 15`.
+
+**If you're not in a group, it'll default back to `/fcast` behaviour.**
 
 ***
-All slash commands may be accessed in lua scripts like this:
+All slash commands may be accessed in Lua scripts like this:
 
 `/fcast` -> `SlashCmdList.FCAST('spell')`
 
