@@ -91,7 +91,8 @@ Replace 5 with the index for the raid icon.
 
 **Cast ability on focus with the specified raid mark only:**
 
-Useful when multiple mobs have exact same name.
+This allows you to i.e always Polymorph Moon. (Useful when multiple mobs have exact same name.)
+
 Replace 5 with the raid icon index. See `/fmark` above for these.
 ```
 /fmcast 5 spellname
