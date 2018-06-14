@@ -37,6 +37,7 @@
 # Advanced options
 
 **Set amount of targets to cycle through: [v1.3.1+]**
+
 Currently only used for [/fmcast](https://github.com/wardz/FocusFrame/wiki/Commands#advanced-commands)
 ```
 /foption tarcycles 15
